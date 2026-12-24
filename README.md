@@ -4,20 +4,21 @@
 
 | Descarga | Requisitos |
 | --- | --- |
-| [Windows 1.11 · EXE](https://github.com/Leurin/DeepBloxLink/raw/refs/heads/main/downloads/DeepBloxLink-1.11.exe) | Windows 10 u 11 x64 y Microsoft Edge WebView2 |
-| [Android 1.11 · APK](https://github.com/Leurin/DeepBloxLink/raw/refs/heads/main/downloads/DeepBloxLink-1.11.apk) | Android 8 o posterior con WebView actualizado |
-| [Web 1.11 · ZIP](https://github.com/Leurin/DeepBloxLink/raw/refs/heads/main/downloads/DeepBloxLink-1.11-web.zip) | Proyecto con API para Netlify, Vercel o Node.js |
+| [Windows 1.13 · EXE](https://github.com/Leurin/DeepBloxLink/raw/refs/heads/main/downloads/DeepBloxLink-1.13.exe) | Windows 10 u 11 x64 y Microsoft Edge WebView2 |
+| [Android 1.13 · APK](https://github.com/Leurin/DeepBloxLink/raw/refs/heads/main/downloads/DeepBloxLink-1.13.apk) | Android 8 o posterior con WebView actualizado |
 
-## Novedades de la versión 1.11
+## Novedades de la versión 1.13
 
-En «Unirse a jugador» aparece un círculo de carga hasta que esté listo el avatar. En «Servers», junto a «Historial», puedes buscar entre 30 juegos. Elige uno y pulsa «Unirse a un servidor privado aleatorio». Se abre una ficha pública de [RBXServers](https://rbxservers.xyz/es/discover) en el navegador. Pulsa «Lanzar» para continuar.
+- La vista previa se activa automáticamente al pegar un enlace o buscar un jugador, incluso si la habías desactivado en una versión anterior.
+- «Servidores» se destaca en la esquina inferior derecha. Elige un juego y pulsa «Unirse a un servidor privado aleatorio» para abrir Quick Launch de RBXServers en el navegador.
+- Si el lanzamiento falla, pulsa «Abrir ficha del servidor» y luego «Lanzar» para probar con el mismo servidor.
 
 La selección se realiza entre servidores compartidos públicamente. El catálogo carga imágenes desde la red de Roblox y consulta los listados de RBXServers al seleccionar un juego. Si no puede actualizar el listado, utiliza las fichas incluidas en la versión. Un servidor puede estar lleno, caducado o restringido. Prueba de nuevo o usa «Ver todos».
 
 ## Crear un acceso
 
 1. Pega un enlace de Roblox o escribe el usuario en «Unirse a jugador».
-2. Activa «Vista previa en línea» para incluir la imagen del juego o el avatar.
+2. Espera a que aparezca el icono del juego o el avatar para incluirlo en el acceso.
 3. Selecciona «Directo» y pulsa «Enviar al escritorio» en Windows o «Añadir al inicio» en Android si el lanzador lo permite.
 
 Para abrir el acceso necesitas tener Roblox instalado y permiso para unirte. Las invitaciones privadas pueden dar acceso al servidor. Comparte los archivos solo con tus invitados.
@@ -27,8 +28,8 @@ Para abrir el acceso necesitas tener Roblox instalado y permiso para unirte. Las
 El EXE se distribuye sin firma Authenticode y Windows puede mostrar un aviso de editor desconocido. La APK está firmada para Android. Puedes comparar el hash del archivo con [SHA256SUMS.txt](downloads/SHA256SUMS.txt). En PowerShell, desde la carpeta de descargas, ejecuta el comando correspondiente.
 
 ```powershell
-Get-FileHash .\DeepBloxLink-1.11.exe -Algorithm SHA256
-Get-FileHash .\DeepBloxLink-1.11.apk -Algorithm SHA256
+Get-FileHash .\DeepBloxLink-1.13.exe -Algorithm SHA256
+Get-FileHash .\DeepBloxLink-1.13.apk -Algorithm SHA256
 ```
 
 La coincidencia confirma que el archivo es idéntico al publicado. Por sí sola no certifica que esté libre de malware.
